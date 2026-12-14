@@ -1,0 +1,27 @@
+Multi-Feature Customer Cluster Analysis
+=============================================
+
+Selected features:
+- Age
+- Annual_Income
+- Spending_Score
+
+Cluster average table:
+           Age  Annual_Income  Spending_Score
+Cluster                                      
+0        45.54       67306.92           21.87
+1        43.81      123973.82           54.96
+2        42.51       48906.83           79.36
+
+Observations:
+1. Annual income separates the clusters with an average difference of 75066.99.
+2. Spending score separates the clusters with an average difference of 57.49.
+3. Cluster 2 has the highest average spending score.
+4. Cluster 0 has the lowest average spending score.
+5. Cluster 2 has the youngest average customer age.
+6. Cluster 0 has the oldest average customer age.
+7. Income and spending score appear to be the clearest features for customer segmentation.
+8. Age provides additional customer information, but it may not separate the groups as clearly as income and spending.
+
+Limitation:
+The dataset contains Age, Annual Income and Spending Score only. Purchase Frequency and Average Order Value were not available, so customer behaviour may not be fully represented.
